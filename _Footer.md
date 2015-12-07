@@ -1,0 +1,1 @@
+<small>* iSwift (c) 2015, InSili.co & Ioannis Zafeiropoulos</small>
