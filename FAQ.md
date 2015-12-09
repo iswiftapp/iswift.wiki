@@ -19,3 +19,9 @@ Example - This *is* a "valid program":
 
 @end
 ```
+
+#### Can I convert full projects?
+
+No, not yet. You *convert* though single (independent) files. `#import` statements *will* be converted, but do not actually expect the file to be "imported" - For that reason, you may use the Prefix Header section in the Preferences panel.
+
+![Prefix Header Panel - Screenshot](http://iswift.org/PrefPanelPrefix.png)
