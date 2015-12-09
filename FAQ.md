@@ -1,4 +1,4 @@
-### Does it convert code blocks?
+#### Can I convert code blocks?
 
 No, it doesn't. As of version 2.2, iSwift recognizes only valid Objective-C programs - something that would normally compile in Xcode.
 
